@@ -6,7 +6,7 @@
 //   * Optional: TWAP_SECONDS (default 1800, allowed 600-3600), RPC_URL (default https://mainnet.base.org)
 //   * Fails closed: no key, wrong key, or no recycler → 503, nothing is signed.
 //   * Only the v2 recycler, only allowlisted tokens, only dust (< $10), only if the user holds the amount.
-//   * CORS: https://statxqo-clickit.github.io only.
+//   * CORS: dusty-recycler.pages.dev (+ legacy origin during redirect).
 //   * Rate limit: POST /quote 20/min per IP. Workers rate-limit binding QUOTE_LIMITER (if bound) plus an
 //     in-isolate sliding window as backstop. Over the limit → 429 + Retry-After. RPC calls time out after 10s.
 //
@@ -30,7 +30,7 @@ const MAX_USD_1E18 = 10n * E18;                // dust = under $10 per quote
 const QUOTE_TTL = 600;                         // seconds (contract hard limit 900)
 const LLAMA = "https://coins.llama.fi/prices/current/";
 const LLAMA_MAX_AGE = 3600, LLAMA_MIN_CONF = 0.9;
-const ORIGINS = ["https://statxqo-clickit.github.io"];
+const ORIGINS = ["https://dusty-recycler.pages.dev", "https://statxqo-clickit.github.io"];
 const TYPES = { Quote: [
   { name: "user", type: "address" }, { name: "token", type: "address" }, { name: "amount", type: "uint256" },
   { name: "dustyOut", type: "uint256" }, { name: "feeBps", type: "uint16" }, { name: "nonce", type: "uint256" },

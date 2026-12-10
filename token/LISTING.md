@@ -1,14 +1,14 @@
 # DUSTY listing steps (after the mainnet deploy)
 
-Logos (GitHub Pages):
-- 256×256 PNG (wallets, token list, Trust Wallet): https://statxqo-clickit.github.io/dusty/token/dusty-256.png
-- 64×64 PNG (Basescan wants PNG 64×64 or SVG 32×32): https://statxqo-clickit.github.io/dusty/token/dusty-64.png
-- 32×32 PNG (favicon-size): https://statxqo-clickit.github.io/dusty/token/dusty-32.png
-- Ownership-proof signing page (personal_sign, no transactions): https://statxqo-clickit.github.io/dusty/sign-message.html
-- 1024×1024 PNG (CoinGecko, press): https://statxqo-clickit.github.io/dusty/token/dusty-logo-1024.png
+Logos:
+- 256×256 PNG (wallets, token list, Trust Wallet): https://dusty-recycler.pages.dev/token/dusty-256.png
+- 64×64 PNG (Basescan wants PNG 64×64 or SVG 32×32): https://dusty-recycler.pages.dev/token/dusty-64.png
+- 32×32 PNG (favicon-size): https://dusty-recycler.pages.dev/token/dusty-32.png
+- Ownership-proof signing page (personal_sign, no transactions): https://dusty-recycler.pages.dev/sign-message.html
+- 1024×1024 PNG (CoinGecko, press): https://dusty-recycler.pages.dev/token/dusty-logo-1024.png
 
 1. **Fill the address.** Replace `0x000…000` in `token/dusty.tokenlist.json` with the TOKEN_ADDRESS from deploy-mainnet.html, bump `timestamp`, push.
-   List URL: https://statxqo-clickit.github.io/dusty/token/dusty.tokenlist.json (schema: https://uniswap.org/tokenlist.schema.json, https://tokenlists.org/).
+   List URL: https://dusty-recycler.pages.dev/token/dusty.tokenlist.json (schema: https://uniswap.org/tokenlist.schema.json, https://tokenlists.org/).
 2. **Basescan token info** (logo + links). Needs: source verified (`tools/basescan-verify.sh`), then ownership verified by signing with the deployer/admin wallet.
    - Guide: https://info.basescan.org/how-to-update-token-info/
    - Ownership: https://info.basescan.org/verifyaddress/

@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-  <head>
+  <head><script>if(/github\.io$/.test(location.hostname))location.replace("https://dusty-recycler.pages.dev"+location.pathname.replace(/^\/dusty/,"")+location.search+location.hash)</script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#060708" />
@@ -10,14 +10,14 @@
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="Recycle the tiny leftover balances in your wallet and receive DUSTY on Base. Connect, tick your dust, confirm in your own wallet. Never asks for a seed phrase.">
-<link rel="canonical" href="https://statxqo-clickit.github.io/dusty/">
+<link rel="canonical" href="https://dusty-recycler.pages.dev/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Dusty">
 <meta property="og:title" content="Dusty · Dust Recycler on Base"><meta property="og:description" content="Recycle the tiny leftover balances in your wallet and receive DUSTY on Base. Connect, tick your dust, confirm in your own wallet. Never asks for a seed phrase.">
-<meta property="og:url" content="https://statxqo-clickit.github.io/dusty/"><meta property="og:image" content="https://statxqo-clickit.github.io/dusty/token/dusty-og-1200x630.png">
+<meta property="og:url" content="https://dusty-recycler.pages.dev/"><meta property="og:image" content="https://dusty-recycler.pages.dev/token/dusty-og-1200x630.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Dusty: recycle your wallet dust">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@DUSTYappsocial">
-<meta name="twitter:title" content="Dusty · Dust Recycler on Base"><meta name="twitter:description" content="Recycle the tiny leftover balances in your wallet and receive DUSTY on Base. Connect, tick your dust, confirm in your own wallet. Never asks for a seed phrase."><meta name="twitter:image" content="https://statxqo-clickit.github.io/dusty/token/dusty-og-1200x630.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://statxqo-clickit.github.io/dusty/#org","name":"Dusty","alternateName":"Dusty Recycler","url":"https://statxqo-clickit.github.io/dusty/","logo":"https://statxqo-clickit.github.io/dusty/token/dusty-logo-1024.png","sameAs":["https://x.com/DUSTYappsocial","https://coinranking.com/coin/ZXRnUifLp+dusty-dusty"],"parentOrganization":{"@type":"Organization","name":"Team C.L.I.C.K.it"}},{"@type":"WebApplication","@id":"https://statxqo-clickit.github.io/dusty/#app","name":"Dusty \u00b7 Dust Recycler","url":"https://statxqo-clickit.github.io/dusty/","applicationCategory":"FinanceApplication","operatingSystem":"Web, Android","description":"Recycle the tiny leftover balances (dust) in your crypto wallet and receive DUSTY on Base. You confirm in your own wallet; Dusty never asks for a seed phrase.","image":"https://statxqo-clickit.github.io/dusty/token/dusty-og-1200x630.png","publisher":{"@id":"https://statxqo-clickit.github.io/dusty/#org"},"sameAs":["https://x.com/DUSTYappsocial","https://coinranking.com/coin/ZXRnUifLp+dusty-dusty"],"isAccessibleForFree":true,"softwareHelp":"https://statxqo-clickit.github.io/dusty/how-it-works.html"}]}</script>
+<meta name="twitter:title" content="Dusty · Dust Recycler on Base"><meta name="twitter:description" content="Recycle the tiny leftover balances in your wallet and receive DUSTY on Base. Connect, tick your dust, confirm in your own wallet. Never asks for a seed phrase."><meta name="twitter:image" content="https://dusty-recycler.pages.dev/token/dusty-og-1200x630.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://dusty-recycler.pages.dev/#org","name":"Dusty","alternateName":"Dusty Recycler","url":"https://dusty-recycler.pages.dev/","logo":"https://dusty-recycler.pages.dev/token/dusty-logo-1024.png","sameAs":["https://x.com/DUSTYappsocial","https://coinranking.com/coin/ZXRnUifLp+dusty-dusty"],"parentOrganization":{"@type":"Organization","name":"Team C.L.I.C.K.it"}},{"@type":"WebApplication","@id":"https://dusty-recycler.pages.dev/#app","name":"Dusty \u00b7 Dust Recycler","url":"https://dusty-recycler.pages.dev/","applicationCategory":"FinanceApplication","operatingSystem":"Web, Android","description":"Recycle the tiny leftover balances (dust) in your crypto wallet and receive DUSTY on Base. You confirm in your own wallet; Dusty never asks for a seed phrase.","image":"https://dusty-recycler.pages.dev/token/dusty-og-1200x630.png","publisher":{"@id":"https://dusty-recycler.pages.dev/#org"},"sameAs":["https://x.com/DUSTYappsocial","https://coinranking.com/coin/ZXRnUifLp+dusty-dusty"],"isAccessibleForFree":true,"softwareHelp":"https://dusty-recycler.pages.dev/how-it-works.html"}]}</script>
 <!--/seo-->
     <link rel="manifest" href="manifest.webmanifest" />
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
@@ -608,8 +608,8 @@
       const DUST_MAX_USD = 10; // a balance under this (in USD) counts as dust
       // WalletConnect: paste a project id from https://cloud.reown.com to switch on the QR / mobile-wallet fallback
       const WC_PROJECT_ID = "285acdd88b8d03791c962a3df94f70fa";
-      const SIWE_DOMAIN = location.host || "statxqo-clickit.github.io";
-      const SIWE_URI = location.host ? location.origin + location.pathname : "https://statxqo-clickit.github.io/dusty/";
+      const SIWE_DOMAIN = location.host || "dusty-recycler.pages.dev";
+      const SIWE_URI = location.host ? location.origin + location.pathname : "https://dusty-recycler.pages.dev/";
       const ETHERS_URL = "./vendor/ethers-6.15.0.min.js";
       const WC_URL = "https://esm.sh/@walletconnect/ethereum-provider@2.26.0";
       const PRICE_URL = "https://coins.llama.fi/prices/current/";
@@ -1362,7 +1362,7 @@
           const prov = session.provider || window.ethereum;
           if (!LIVE) { toast("$" + TOKEN_TICKER + " address is published at launch"); return; }
           try { await ensureNet(prov); } catch (e) {}
-          await prov.request({ method: "wallet_watchAsset", params: { type: "ERC20", options: { address: TOKEN_ADDRESS, symbol: TOKEN_TICKER, decimals: 18, image: "https://statxqo-clickit.github.io/dusty/token/dusty-256.png" } } });
+          await prov.request({ method: "wallet_watchAsset", params: { type: "ERC20", options: { address: TOKEN_ADDRESS, symbol: TOKEN_TICKER, decimals: 18, image: "https://dusty-recycler.pages.dev/token/dusty-256.png" } } });
           toast("$" + TOKEN_TICKER + " added on " + NET.name);
         } catch (e) { toast("Couldn't add token"); }
       });

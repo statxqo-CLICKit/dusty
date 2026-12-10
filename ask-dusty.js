@@ -2,7 +2,7 @@
 (function () {
   var NET = "Base";
   var FAQ = [
-    ["connect", "How do I connect my wallet?", "Tap <b>Connect wallet</b>, then pick your wallet (MetaMask, Coinbase Wallet, Rabby…). On a phone, open Dusty inside your wallet app's browser: in MetaMask tap the <b>Browser</b> tab and go to <b>statxqo-clickit.github.io/dusty</b>. Connecting only shares your public address."],
+    ["connect", "How do I connect my wallet?", "Tap <b>Connect wallet</b>, then pick your wallet (MetaMask, Coinbase Wallet, Rabby…). On a phone, open Dusty inside your wallet app's browser: in MetaMask tap the <b>Browser</b> tab and go to <b>dusty-recycler.pages.dev</b>. Connecting only shares your public address."],
     ["base", "How do I switch to Base?", "Dusty asks your wallet to switch for you. Tap <b>Switch to Base</b> when you see the yellow banner, then approve in your wallet. Manual way in MetaMask: tap the network name at the top and choose <b>Base</b>."],
     ["dust", "What is dust?", "Dust is a tiny leftover token balance, usually a few cents, that is worth less than the gas to move it. It just clutters your wallet. Dusty counts anything under $10 as dust."],
     ["how", "How do I recycle?", "1) Connect your wallet. 2) Sign in (free) or skip. 3) Dusty scans for dust. 4) Tick the dust you want to recycle and tap <b>Recycle dust</b>. 5) Approve the exact amount, then confirm the recycle in your wallet. DUSTY arrives in a few seconds."],
